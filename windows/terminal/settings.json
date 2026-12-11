@@ -177,7 +177,7 @@
                 "foreground": "#BBB000",
                 "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
                 "name": "Command Prompt",
-                "hidden": true,
+                "hidden": false,
                 "experimental.retroTerminalEffect": true,
                 "startingDirectory": "%SYSTEMDRIVE%/",
                 "useAcrylic": true
