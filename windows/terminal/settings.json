@@ -80,28 +80,18 @@
                 "adjustIndistinguishableColors": "always",
                 "backgroundImage": "ms-appdata:///Local/cygwin.png",
                 "commandline": "%SystemDrive%//Cygwin64//bin//bash.exe --login -i",
-                "cursorColor": "#00FF00",
                 "guid": "{a8029c17-5fa8-48d3-ba23-8c158ac3785f}",
-                "hidden": false,
                 "icon": "ms-appdata:///Local/cygwin.ico",
-                "name": "Cygwin"
-            },
-            {
-                // Ubuntu 26.04 LTS 
-                "backgroundImage": "ms-appdata:///Local/ubuntu.png",
-                "commandline": "wsl -d Ubuntu-26.04 -u root",
-                "guid": "{3593f4f8-fa59-56e5-915e-dad2cf127b91}",
+                "cursorColor": "#00FF00",
                 "hidden": false,
-                "name": "Ubuntu-26.04",
-                "pathTranslationStyle": "wsl",
-                "wsl.distribution-type": "ubuntu",
-                "source": "Microsoft.WSL"
+                "name": "Cygwin"
             },
             {
                 // Ubuntu
                 "backgroundImage": "ms-appdata:///Local/ubuntu.png",
                 "commandline": "wsl -d Ubuntu -u root",
                 "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+                "icon": "ms-appdata:///Local/ubuntu.ico",
                 "hidden": false,
                 "name": "Ubuntu",
                 "pathTranslationStyle": "wsl",
@@ -109,12 +99,24 @@
                 "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc"
             },
             {
+                // Ubuntu 26.04 LTS 
+                "backgroundImage": "ms-appdata:///Local/ubuntu.png",
+                "commandline": "wsl -d Ubuntu-26.04 -u root",
+                "guid": "{3593f4f8-fa59-56e5-915e-dad2cf127b91}",
+                "icon": "ms-appdata:///Local/ubuntu.ico",
+                "hidden": false,
+                "name": "Ubuntu-26.04",
+                "pathTranslationStyle": "wsl",
+                "wsl.distribution-type": "ubuntu",
+                "source": "Microsoft.WSL"
+            },
+            {
                 // Ubuntu 24.04 LTS
                 "backgroundImage": "ms-appdata:///Local/ubuntu.png",
                 "commandline": "wsl -d Ubuntu-24.04 -u root",
                 "guid": "{d8e96812-b789-5068-a5ae-10b2fb53e95f}",
+                "icon": "ms-appdata:///Local/ubuntu.ico",
                 "hidden": false,
-                "icon": "ms-appdata:///Local/Ubuntu.ico",
                 "name": "Ubuntu 24.04 LTS",
                 "pathTranslationStyle": "wsl",
                 "wsl.distribution-type": "ubuntu",
@@ -125,8 +127,8 @@
                 "backgroundImage": "ms-appdata:///Local/debian.png",
                 "commandline": "wsl -d debian -u root",
                 "guid": "{d187cfb1-b46f-5ac1-8c8d-2fc5b94f30cb}",
+                "icon": "ms-appdata:///Local/debian.ico",
                 "hidden": false,
-                "icon": "ms-appdata:///Local/Debian.ico",
                 "name": "Debian GNU/Linux",
                 "pathTranslationStyle": "wsl",
                 "wsl.distribution-type": "debian",
@@ -137,8 +139,8 @@
                 "backgroundImage": "ms-appdata:///Local/kali.png",
                 "commandline": "wsl -d kali-linux -u root",
                 "guid": "{817cd70a-734e-548e-83d8-3620037ff3b2}",
+                "icon": "ms-appdata:///Local/kali.ico",
                 "hidden": false,
-                "icon": "ms-appdata:///Local/Kali.ico",
                 "name": "Kali Linux Rolling",
                 "pathTranslationStyle": "wsl",
                 "wsl.distribution-type": "kali",
@@ -158,7 +160,16 @@
                 "commandline": "wsl -d archlinux -u root",
                 "guid": "{c9b2c9d6-ad91-5898-bc3b-6e8415c292ac}",
                 "hidden": false,
-                "name": "archlinux",
+                "name": "Archlinux",
+                "pathTranslationStyle": "wsl",
+                "source": "Microsoft.WSL"
+            },
+            {
+                // Azure Linux 4
+                "commandline": "wsl -d AzureLinux-4 -u root",
+                "guid": "{d09ccc5a-0398-5386-a995-67ba22fb67a3}",
+                "hidden": false,
+                "name": "AzureLinux-4",
                 "pathTranslationStyle": "wsl",
                 "source": "Microsoft.WSL"
             },
@@ -174,11 +185,11 @@
             },
             {
                 // Command Prompt
-                "foreground": "#BBB000",
+                "foreground": "#00CC33",
                 "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
                 "name": "Command Prompt",
                 "hidden": false,
-                "experimental.retroTerminalEffect": true,
+                "experimental.retroTerminalEffect": false,
                 "startingDirectory": "%SYSTEMDRIVE%/",
                 "useAcrylic": true
             },
